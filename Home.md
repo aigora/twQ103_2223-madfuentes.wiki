@@ -106,11 +106,11 @@ En esta función se hacen llamadas a:
 ```
 void imprimir_fichero_mensual(struct distrito mi_distrito);
 ```
-En esta función se recorre la estructura distrito seleccionada y se imprime. Antes de imprimir cada parámetro de cada fuente se chequea contra los límites de cada parámetro para ver si hay que marcarlos de diferente color para que resalten en la visualización general.
+En esta función se recorre la estructura distrito seleccionada y se imprime. Antes de imprimir, se revisan los parámetros para comprobar si están dentro de los límites establecidos en el programa (alertas). Si los valores están fueran de ellos se resaltan con un fondo rojo y la letra en amarillo.
 ```
 void imprimir_dato(struct distrito mi_distrito, int indice, char *dato);
 ```
-Esta función simplemente coge los parametros de entrada del usuario (Fuente, año, mes, distrito, etc) y con ellos chequea contra la estructura distrito y proporciona el dato específico.
+Esta función coge los parámetros de entrada que le indica el usuario (Fuente, año, mes, distrito, etc), haciendo una búsqueda sobre los ficheros cargados, y proporciona el dato específico.
 
 ## Función estadistica_ficheros
 ```
@@ -120,7 +120,7 @@ Esta función hace llamadas a:
 ```
 struct estadisticas obtener_valores_estadisticos(float datos_estadistica[50], int num_fuentes);
 ```
-Esta función devuelve una estructura estadisticas donde se ha almacenado los datos procesados de un vector de 50 float que se suministra como argumento. Para ello se utiliza 5 algoritmos diferentes para la obtención del máximo, mínimo, media, mediana y moda.
+Esta función devuelve una estructura estadisticas donde se han almacenado los datos procesados de un vector de 50 float que se suministra como argumento. Para ello se utilizan 5 algoritmos diferentes para la obtención del máximo, mínimo, media, mediana y moda.
 ```
 void imprimir_valores_estadisticos(struct distrito mi_distrito);
 ```
@@ -143,5 +143,5 @@ void menu_carga_ficheros(void);
 void menu_visualizacion_datos(void);
 void menu_estadisticas(void);
 ```
-Las diferentes funciones menus contienen el código que se muestra por pantalla tanto del menú principal como de los 3 submenús.
+Las diferentes funciones menús contienen el código que se muestra por pantalla tanto del menú principal como de los 3 submenús.
 

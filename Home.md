@@ -1,4 +1,6 @@
-En la primera pantalla del programa aparecerá el banner con el nombre del proyecto y un breve subtitulo.
+Instrucciones de uso del programa.
+
+En la primera pantalla aparecerá el banner con el nombre del proyecto y un breve subtítulo.
 
 ![banner](https://github.com/aigora/twQ103_2223-madfuentes/assets/61664059/8557b8d4-fef5-4666-8a0d-3174190015f5)
 

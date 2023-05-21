@@ -1,4 +1,4 @@
-Instrucciones de uso del programa.
+# Instrucciones de uso del programa.
 
 En la primera pantalla aparecerá el banner con el nombre del proyecto y un breve subtítulo.
 
@@ -70,3 +70,23 @@ Con la segunda opción obtenemos la tendencia anual de cada fuente.
 Y por último con la tercera opción volvemos al menú principal.
 
 Donde podemos realizar cualquiera de las acciones previamente explicadas o bien con la cuarta opción dentro del menú principal, cerrar el programa.
+
+# Estructura del código
+
+Contamos con un menú principal y 3 submenús (carga de ficheros, visualización de ficheros y análisis estadístico). Cada uno de los menú está compuesto de un switch-case con 3 ó 4 opciones. Si no se elige la opción Salir/volver, el menú se muestra una y otra vez utilizándose para ello un do-while.
+
+Hay 3 estructuras principales que son: fuente, distrito y estadisticas.
+* La estructura fuente contiene los parámetros importantes de la fuente (pH, Conductividad, Turbidez y Coliformes) así como su nombre.
+* La estructura distrito contiene el nombre del distrito, el año, el mes y un vector de 50 estructuras fuente.
+* La estructura estadisticas es independiente de las dos estructuras anteriores y se utiliza para el cálculo de las estadisticas básicas (máximo, mínimo, media, mediana y moda).
+
+Todo el programa se encuentra organizado en funciones. Desde cada uno de los switch-case se llama a las funciones correspondientes de los diferentes subgrupos.
+
+Las funciones principales son: main, carga_ficheros, visualizacion_ficheros y estadistica_ficheros
+Estas cuatro funciones son las que contienen los switch-case indicados anteriormente.
+
+## Funcion carga_ficheros
+
+## Funcion visualizacion_ficheros
+
+## Funcion estadistica_ficheros

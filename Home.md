@@ -91,7 +91,9 @@ Estas cuatro funciones son las que contienen los switch-case indicados anteriorm
 void carga_ficheros(struct distrito distrito_cargado[100]);
 ```
 En esta función se hacen las llamadas a:
-```struct distrito cargar_fichero_nuevo(char nombre_fichero[32])```
+```
+struct distrito cargar_fichero_nuevo(char nombre_fichero[32])
+```
 Es una función para leer el fichero de datos mensual y transformarlo a la estructura distrito para almacenarlo y tenerlo disponible durante la ejecución del programa.
 
 Dentro del switch-case de la función **carga_ficheros** hacemos las carga simple o la carga múltiple. Ambas cargas se almacenan en un vector de ```struct distrito distrito_cargado[100]``` definido en la función **main**.

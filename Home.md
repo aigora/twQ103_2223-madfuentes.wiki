@@ -107,7 +107,7 @@ void imprimir_fichero_mensual(struct distrito mi_distrito);
 En esta función se recorre la estructura distrito seleccionada y se imprime. Antes de imprimir cada parámetro de cada fuente se chequea contra los límites de cada parámetro para ver si hay que marcarlos de diferente color para que resalten en la visualización general.
 ```
 void imprimir_dato(struct distrito mi_distrito, int indice, char *dato);
-``
+```
 Esta función simplemente coge los parametros de entrada del usuario (Fuente, año, mes, distrito, etc) y con ellos chequea contra la estructura distrito y proporciona el dato específico.
 
 ## Función estadistica_ficheros

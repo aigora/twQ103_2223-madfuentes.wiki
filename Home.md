@@ -47,5 +47,24 @@ Con la segunda opción podemos mostrar el dato exacto que queremos rescatar, sim
 
 Con la tercera opción dentro del submenú de visualización se vuelve al menú principal.
 
+Accediendo a la tercera opción del menú principal entramos en el submenú de estadísticas, dentro del cual hay 3 opciones.
+
+![submenuestadisticas](https://github.com/aigora/twQ103_2223-madfuentes/assets/61664059/e1c6350b-e835-48ea-ac2e-7dfd2aace253)
+
+Con la primera opción obtendremos una serie de estadísticas de un fichero, pero previamente hay que seleccionar el fichero en concreto con el que queremos trabajar.
+
+![preseleccionestadisticasbasicas](https://github.com/aigora/twQ103_2223-madfuentes/assets/61664059/cadbcb78-bf24-4e35-8244-f545a4c9003f)
+
+Dentro de las estadísticas que obtenemos están: la moda, la media, la mediana, el máximo y el mínimo.
+
+![estadisticasbasicasdistritoymes](https://github.com/aigora/twQ103_2223-madfuentes/assets/61664059/a35f4d77-377a-4215-9a4b-37ec41d01a20)
 
 
+Con la segunda opción obtenemos la tendencia anual de cada fuente.
+
+
+![tendencia anual](https://github.com/aigora/twQ103_2223-madfuentes/assets/61664059/3ee693bf-c690-473d-9a94-5fbf6f96d610)
+
+Y por último con la tercera opción volvemos al menú principal.
+
+Donde podemos realizar cualquiera de las acciones previamente explicadas o bien con la cuarta opción dentro del menú principal, cerrar el programa.

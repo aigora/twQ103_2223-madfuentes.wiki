@@ -75,18 +75,71 @@ Donde podemos realizar cualquiera de las acciones previamente explicadas o bien 
 
 Contamos con un menú principal y 3 submenús (carga de ficheros, visualización de ficheros y análisis estadístico). Cada uno de los menú está compuesto de un switch-case con 3 ó 4 opciones. Si no se elige la opción Salir/volver, el menú se muestra una y otra vez utilizándose para ello un do-while.
 
-Hay 3 estructuras principales que son: fuente, distrito y estadisticas.
+Hay 3 estructuras principales que son: **fuente**, **distrito** y **estadisticas**.
 * La estructura fuente contiene los parámetros importantes de la fuente (pH, Conductividad, Turbidez y Coliformes) así como su nombre.
 * La estructura distrito contiene el nombre del distrito, el año, el mes y un vector de 50 estructuras fuente.
 * La estructura estadisticas es independiente de las dos estructuras anteriores y se utiliza para el cálculo de las estadisticas básicas (máximo, mínimo, media, mediana y moda).
 
 Todo el programa se encuentra organizado en funciones. Desde cada uno de los switch-case se llama a las funciones correspondientes de los diferentes subgrupos.
 
-Las funciones principales son: main, carga_ficheros, visualizacion_ficheros y estadistica_ficheros
+Las funciones principales son: **main**, **carga_ficheros**, **visualizacion_ficheros** y **estadistica_ficheros**.
+
 Estas cuatro funciones son las que contienen los switch-case indicados anteriormente.
 
-## Funcion carga_ficheros
+## Función carga_ficheros
+```
+void carga_ficheros(struct distrito distrito_cargado[100]);
+```
+En esta función se hacen las llamadas a:
+```struct distrito cargar_fichero_nuevo(char nombre_fichero[32])```
+Es una función para leer el fichero de datos mensual y transformarlo a la estructura distrito para almacenarlo y tenerlo disponible durante la ejecución del programa.
 
-## Funcion visualizacion_ficheros
+Dentro del switch-case de la función **carga_ficheros** hacemos las carga simple o la carga múltiple. Ambas cargas se almacenan en un vector de ```struct distrito distrito_cargado[100]``` definido en la función **main**.
 
-## Funcion estadistica_ficheros
+## Función visualizacion_ficheros
+```
+void visualizacion_ficheros(struct distrito distrito_cargado[100]);
+```
+En esta función se hacen llamadas a:
+```
+void imprimir_fichero_mensual(struct distrito mi_distrito);
+```
+En esta función se recorre la estructura distrito seleccionada y se imprime. Antes de imprimir cada parámetro de cada fuente se chequea contra los límites de cada parámetro para ver si hay que marcarlos de diferente color para que resalten en la visualización general.
+```
+void imprimir_dato(struct distrito mi_distrito, int indice, char *dato);
+``
+Esta función simplemente coge los parametros de entrada del usuario (Fuente, año, mes, distrito, etc) y con ellos chequea contra la estructura distrito y proporciona el dato específico.
+
+## Función estadistica_ficheros
+```
+void estadisticas_ficheros(struct distrito distrito_cargado[100]);
+```
+Esta función hace llamadas a:
+```
+struct estadisticas obtener_valores_estadisticos(float datos_estadistica[50], int num_fuentes);
+```
+Esta función devuelve una estructura estadisticas donde se ha almacenado los datos procesados de un vector de 50 float que se suministra como argumento. Para ello se utiliza 5 algoritmos diferentes para la obtención del máximo, mínimo, media, mediana y moda.
+```
+void imprimir_valores_estadisticos(struct distrito mi_distrito);
+```
+Esta función utiliza la función obtener_valores_estadisticos para cada uno de los 4 parámetros (**pH**, **Conductividad**, **Turbidez** y **Coliformes**)
+```
+void regresion_lineal(struct distrito distrito_cargado[12]);
+```
+Esta función calcula la tendencia buscando la recta de ajuste por el método de mínimos cuadrados. La formula utilizada es:
+`m = (n * Σ(xy) - Σx * Σy) / (n * Σ(x^2) - (Σx)^2)`
+
+
+## Funciones banner y menus
+```
+void banner(void);
+```
+Esta función se llama desde la función **main** y contiene el llamado ascii art para mostrar el banner del programa.
+```
+void menu_principal(void);
+void menu_carga_ficheros(void);
+void menu_visualizacion_datos(void);
+void menu_estadisticas(void);
+```
+Las diferentes funciones menus contienen el código que se muestra por pantalla tanto del menú principal como de los 3 submenús.
+
